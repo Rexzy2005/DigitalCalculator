@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="top">
+        <span class="title">Digital Calculator</span>
+      </div>
+      <div class="screen">
+        <input type="text" id="displayInput" readonly />
+
+        <input type="text" id="displayResult" readonly />
+      </div>
+
+      <div class="keys">
+        <div class="key">
+          <button onclick="clearToDisplay()" class="clear">C</button>
+          <button onclick="deleteToDisplay()" class="delete">Del</button>
+          <button onclick="appendToDisplay('*')" class="operator">*</button>
+          <button onclick="appendToDisplay('/')" class="operator">/</button>
+        </div>
+        <div class="key">
+          <button onclick="appendToDisplay('7')">7</button>
+          <button onclick="appendToDisplay('8')">8</button>
+          <button onclick="appendToDisplay('9')">9</button>
+          <button onclick="appendToDisplay('-')" class="operator">-</button>
+        </div>
+        <div class="key">
+          <button onclick="appendToDisplay('4')">4</button>
+          <button onclick="appendToDisplay('5')">5</button>
+          <button onclick="appendToDisplay('6')">6</button>
+          <button onclick="appendToDisplay('+')" class="operator">+</button>
+        </div>
+        <div class="key">
+          <button onclick="appendToDisplay('1')">1</button>
+          <button onclick="appendToDisplay('2')">2</button>
+          <button onclick="appendToDisplay('3')">3</button>
+          <button onclick="appendToDisplay('.')" class="operator">.</button>
+        </div>
+        <div class="key">
+          <!-- open and close brackets -->
+          <button onclick="addBrackets()" class="operator">&#40; &#41;</button>
+          <button onclick="appendToDisplay('0')">0</button>
+          <button onclick="appendToDisplay('%')" class="operator">%</button>
+          <button onclick="calculate()" class="equal">=</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

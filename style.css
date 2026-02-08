@@ -1,0 +1,103 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "inter", sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 10px;
+}
+.container {
+  max-width: 300px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border: 1px solid;
+  gap: 10px;
+  border-radius: 20px;
+  background: #000;
+}
+.container .top {
+  display: flex;
+  justify-content: center;
+}
+.container .title {
+  text-align: left;
+  font-size: 12px;
+  color: #fff;
+  background: #363636;
+  padding: 5px 10px;
+  border-radius: 50px;
+  margin-bottom: 5px;
+}
+.container .screen {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  background: #2b2a2a;
+  border-radius: 10px;
+  padding: 0 10px;
+}
+.container .screen input {
+  width: 100%;
+  font-size: 8px;
+  padding: 15px 5px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  text-align: right;
+}
+.container .screen input#displayInput {
+  font-size: 18px;
+}
+.container .screen input#displayResult {
+  font-size: 32px;
+  font-weight: bold;
+}
+.container .keys {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+.container .keys .key {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 10px;
+}
+.container .keys button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+}
+
+.container .keys button.clear {
+  background: orange;
+  color: #fff;
+}
+.container .keys button.delete {
+  background: red;
+  color: #fff;
+}
+.container .keys button.equal {
+  background: green;
+  color: #fff;
+}
+.container .keys button.operator {
+  background: #2b2a2a;
+  color: #fff;
+}
